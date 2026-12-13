@@ -1,0 +1,18 @@
+# XRayLoupe — зависимости.
+# PyTorch ставится ОТДЕЛЬНО в setup_env.bat с официального CUDA-индекса
+# (на Windows PyPI по умолчанию отдаёт CPU-сборку). Здесь он указан как
+# запасной вариант: если CUDA-шаг уже выполнился, pip просто пропустит строку.
+numpy>=1.26
+opencv-python-headless>=4.9
+mss>=9.0
+keyboard>=0.13.5
+PySide6>=6.6
+torch>=2.2
+transformers>=4.57
+accelerate>=0.30
+huggingface_hub>=0.30
+pillow>=10.0
+qwen-vl-utils>=0.0.8
+bitsandbytes>=0.43
+ultralytics>=8.3
+pytest>=8.0

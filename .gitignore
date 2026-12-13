@@ -1,0 +1,31 @@
+# Окружение и кэши
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Модели: любые веса и кэш Qwen (~4 ГБ) не коммитим
+Qwen3-VL-2B-Instruct/
+*.safetensors
+*.pt
+!models/weld_yolo.pt
+yolo11n.pt
+
+# Датасеты и результаты обучения
+datasets/
+runs/
+*.cache
+
+# Сгенерированные демо-снимки
+xray_loupe/demo_images/
+
+# Логи и локальные файлы
+*.log
+.hf-model/
+
+# Явные шаблоны для вложенных копий
+**/Qwen3-VL-2B-Instruct/**
+**/*.safetensors
+**/models/**/*.pt
+!models/weld_yolo.pt
